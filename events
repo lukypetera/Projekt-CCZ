@@ -1,0 +1,24 @@
+{
+    "events": {
+        "lump:spawn_as_baby": {
+            "mob_age": -24000
+        },
+        "lump:spawn_large": {
+            "scale": 2
+        },
+        "lump:spawn_as_hostile": {
+            "mob_difficulty": 3
+        },
+        "lump:spawn_as_netural": {
+            "mob_difficulty": 2
+        },
+        "lump:spawn_as_passive": {
+            "mob_difficulty": 1
+        },
+        "lump:set_to_fire_immune": {
+            "mob_immunities": [
+                "fire_and_lava"
+            ]
+        }
+    }
+}
